@@ -6,6 +6,11 @@ API REST para cadastro e gestão de imóveis, construída com **FastAPI** e **SQ
 
 API completa com operações CRUD (Criar, Ler, Atualizar, Remover) para gerenciar imóveis: endereço, tipo, preço, quartos e metragem. Inclui validação automática de dados, filtros, paginação e documentação interativa.
 
+## Demonstração
+
+![Documentação Swagger](prints/swagger.png)
+*Interface interativa do Swagger UI em `/docs`*
+
 ## Como rodar
 
 ```bash
