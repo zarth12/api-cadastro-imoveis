@@ -1,0 +1,43 @@
+# =============================================================================
+# .gitignore — API de Cadastro de Imoveis
+# =============================================================================
+
+# --- Banco de dados local ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Ambiente ---
+.env
+.env.local
+venv/
+.venv/
+ENV/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+eggs/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- IDE ---
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# --- SO ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
